@@ -1,0 +1,145 @@
+/* Disclaimer Page Container */
+.disclaimer-page {
+  min-height: 100vh;
+  background-color: #ffffff;
+  padding: 40px 0 80px;
+}
+
+/* Breadcrumb Navigation */
+.breadcrumb {
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+.breadcrumb-link {
+  color: #666;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.breadcrumb-link:hover {
+  color: #e91e63;
+  text-decoration: underline;
+}
+
+.breadcrumb-separator {
+  margin: 0 8px;
+  color: #999;
+}
+
+.breadcrumb-current {
+  color: #e91e63;
+  font-weight: 500;
+}
+
+/* Page Title */
+.disclaimer-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #2c2c2c;
+  margin-bottom: 40px;
+  position: relative;
+  padding-bottom: 15px;
+}
+
+.disclaimer-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 80px;
+  height: 3px;
+  background-color: #e91e63;
+}
+
+/* Disclaimer Content */
+.disclaimer-content {
+  max-width: 1000px;
+}
+
+/* Section */
+.disclaimer-section {
+  margin-bottom: 40px;
+}
+
+.section-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #752f8b;
+  margin-bottom: 15px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.section-text {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .disclaimer-page {
+    padding: 30px 0 60px;
+  }
+  
+  .disclaimer-title {
+    font-size: 32px;
+  }
+  
+  .section-title {
+    font-size: 20px;
+  }
+  
+  .section-text {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .disclaimer-page {
+    padding: 25px 0 50px;
+  }
+  
+  .breadcrumb {
+    font-size: 12px;
+    margin-bottom: 20px;
+  }
+  
+  .disclaimer-title {
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+  
+  .disclaimer-title::after {
+    width: 60px;
+  }
+  
+  .section-title {
+    font-size: 18px;
+  }
+  
+  .section-text {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 576px) {
+  .disclaimer-page {
+    padding: 20px 0 40px;
+  }
+  
+  .disclaimer-title {
+    font-size: 24px;
+  }
+  
+  .section-title {
+    font-size: 16px;
+  }
+  
+  .section-text {
+    font-size: 12px;
+  }
+}

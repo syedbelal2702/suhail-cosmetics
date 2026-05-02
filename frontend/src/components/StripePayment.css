@@ -1,0 +1,49 @@
+.stripe-form {
+  width: 100%;
+}
+
+.stripe-card-element {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: white;
+  transition: border-color 0.3s;
+}
+
+.stripe-card-element:hover {
+  border-color: #e91e63;
+}
+
+.stripe-card-element:focus-within {
+  border-color: #e91e63;
+  box-shadow: 0 0 0 2px rgba(233, 30, 99, 0.1);
+}
+
+.btn-pay {
+  background-color: #e91e63;
+  border: none;
+  padding: 12px;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+.btn-pay:hover {
+  background-color: #c2185b;
+}
+
+.btn-pay:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.stripe-security {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 12px;
+  color: #666;
+}
+
+.stripe-security i {
+  margin-right: 5px;
+  color: #28a745;
+}

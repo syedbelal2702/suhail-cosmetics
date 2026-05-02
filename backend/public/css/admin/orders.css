@@ -1,0 +1,407 @@
+/* ============================================
+   ORDER MANAGEMENT STYLES
+   ============================================ */
+
+/* Orders Page Header */
+.orders-header {
+    margin-bottom: 30px;
+}
+
+/* Status Tabs */
+.status-tabs {
+    background: white;
+    border-radius: 16px;
+    padding: 8px;
+    margin-bottom: 25px;
+    box-shadow: var(--shadow-sm);
+}
+
+.status-tab {
+    padding: 10px 24px;
+    border-radius: 12px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.status-tab:hover {
+    background: #f1f5f9;
+}
+
+.status-tab.active {
+    background: var(--gradient-primary);
+    color: white;
+}
+
+.status-tab .badge {
+    background: rgba(0,0,0,0.1);
+    color: inherit;
+}
+
+/* Filter Card */
+.filter-card {
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 25px;
+    box-shadow: var(--shadow-sm);
+}
+
+.filter-input {
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 10px 16px;
+    transition: all 0.3s;
+}
+
+.filter-input:focus {
+    border-color: var(--primary);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(233, 30, 99, 0.1);
+}
+
+.filter-btn {
+    background: var(--gradient-primary);
+    border: none;
+    border-radius: 12px;
+    padding: 10px 24px;
+    color: white;
+    font-weight: 500;
+    width: 100%;
+}
+
+/* Orders Table */
+.orders-table-container {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+}
+
+.orders-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.orders-table thead {
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+}
+
+.orders-table th {
+    padding: 16px 20px;
+    color: white;
+    font-weight: 600;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.orders-table td {
+    padding: 16px 20px;
+    border-bottom: 1px solid #eef2f7;
+    vertical-align: middle;
+}
+
+.orders-table tbody tr {
+    transition: all 0.3s ease;
+}
+
+.orders-table tbody tr:hover {
+    background: #f8f9fa;
+}
+
+/* Order Number */
+.order-number {
+    font-weight: 700;
+    color: var(--dark);
+    font-size: 14px;
+}
+
+/* Customer Info */
+.customer-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.customer-name {
+    font-weight: 600;
+    color: var(--dark);
+}
+
+.customer-email {
+    font-size: 12px;
+    color: var(--gray);
+    margin-top: 2px;
+}
+
+/* Order Total */
+.order-total {
+    font-weight: 700;
+    color: var(--primary);
+    font-size: 16px;
+}
+
+/* Status Badges */
+.order-status {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.status-pending {
+    background: #fef3c7;
+    color: #d97706;
+}
+
+.status-processing {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.status-shipped {
+    background: #e0e7ff;
+    color: #4f46e5;
+}
+
+.status-delivered {
+    background: #d1fae5;
+    color: #059669;
+}
+
+.status-cancelled {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+/* Tracking Badge */
+.tracking-badge {
+    display: inline-block;
+    background: #f1f5f9;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-family: monospace;
+}
+
+/* Order Details Page */
+.order-details-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    margin-bottom: 24px;
+}
+
+.order-details-header {
+    padding: 20px 25px;
+    background: linear-gradient(135deg, #f8f9fa 0%, #fff 100%);
+    border-bottom: 1px solid #eef2f7;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.order-details-header h5 {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.order-details-header h5 i {
+    color: var(--primary);
+    margin-right: 8px;
+}
+
+.order-details-body {
+    padding: 25px;
+}
+
+/* Items Table */
+.items-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.items-table th {
+    padding: 12px;
+    background: #f8f9fa;
+    font-weight: 600;
+    font-size: 13px;
+    color: var(--dark);
+}
+
+.items-table td {
+    padding: 12px;
+    border-bottom: 1px solid #eef2f7;
+}
+
+/* Info Grid */
+.info-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #eef2f7;
+}
+
+.info-label {
+    font-weight: 600;
+    color: var(--dark);
+}
+
+.info-value {
+    color: var(--gray);
+}
+
+/* Status Update Form */
+.status-select {
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 10px;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+/* Print Button */
+.print-btn {
+    background: linear-gradient(135deg, #64748b, #475569);
+    border: none;
+    padding: 12px 24px;
+    border-radius: 12px;
+    color: white;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.print-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Empty State */
+.empty-orders {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.empty-orders i {
+    font-size: 64px;
+    color: #cbd5e1;
+    margin-bottom: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .orders-table-container {
+        overflow-x: auto;
+    }
+    
+    .orders-table {
+        min-width: 700px;
+    }
+    
+    .status-tabs {
+        overflow-x: auto;
+        white-space: nowrap;
+        display: flex;
+    }
+    
+    .order-details-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .info-row {
+        flex-direction: column;
+        text-align: center;
+        gap: 5px;
+    }
+}
+
+
+
+/* Pagination Styles */
+.pagination-wrapper {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.pagination {
+    display: flex;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.pagination li {
+    display: inline-block;
+}
+
+.pagination li a, 
+.pagination li span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 40px;
+    height: 40px;
+    padding: 0 12px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    color: var(--dark);
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.pagination li a:hover {
+    background: var(--gradient-primary);
+    border-color: var(--primary);
+    color: white;
+    transform: translateY(-2px);
+}
+
+.pagination li.active span {
+    background: var(--gradient-primary);
+    border-color: var(--primary);
+    color: white;
+}
+
+.pagination li.disabled span {
+    background: #f1f5f9;
+    color: #94a3b8;
+    cursor: not-allowed;
+}
+
+.pagination .page-item:first-child a,
+.pagination .page-item:last-child a {
+    font-weight: 600;
+}
+
+/* Responsive pagination */
+@media (max-width: 576px) {
+    .pagination li a, 
+    .pagination li span {
+        min-width: 35px;
+        height: 35px;
+        padding: 0 8px;
+        font-size: 12px;
+    }
+}

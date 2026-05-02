@@ -1,0 +1,241 @@
+/* Location Page Container */
+.location-page {
+  min-height: 100vh;
+  background-color: #ffffff;
+  padding: 40px 0 80px;
+}
+
+/* Breadcrumb Navigation */
+.breadcrumb {
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+.breadcrumb-link {
+  color: #666;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.breadcrumb-link:hover {
+  color: #e91e63;
+  text-decoration: underline;
+}
+
+.breadcrumb-separator {
+  margin: 0 8px;
+  color: #999;
+}
+
+.breadcrumb-current {
+  color: #e91e63;
+  font-weight: 500;
+}
+
+/* Page Title */
+.location-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #2c2c2c;
+  margin-bottom: 40px;
+  position: relative;
+  padding-bottom: 15px;
+}
+
+.location-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 80px;
+  height: 3px;
+  background-color: #e91e63;
+}
+
+/* Location Content */
+.location-content {
+  max-width: 1000px;
+}
+
+/* Location Column */
+.location-col {
+  margin-bottom: 30px;
+}
+
+/* Location Card */
+.location-card {
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  padding: 30px;
+  height: 100%;
+  transition: all 0.3s ease;
+  border-left: 4px solid #e91e63;
+}
+
+.location-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Location Subtitle */
+.location-subtitle {
+  font-size: 22px;
+  font-weight: 600;
+  color: #752f8b;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #eaeaea;
+}
+
+/* Address Details */
+.address-details {
+  margin-top: 15px;
+}
+
+.address-details p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.phone-number {
+  font-weight: 600;
+  color: #2c2c2c !important;
+  margin-top: 10px;
+  font-size: 18px !important;
+}
+
+.appointment-note {
+  font-style: italic;
+  color: #e91e63 !important;
+  margin-top: 15px;
+  font-size: 14px !important;
+}
+
+/* Map Placeholder */
+.map-placeholder {
+  margin-top: 50px;
+  padding-top: 30px;
+  border-top: 1px solid #eaeaea;
+}
+
+.map-container {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 400px;
+  display: block;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .location-page {
+    padding: 30px 0 60px;
+  }
+  
+  .location-title {
+    font-size: 32px;
+  }
+  
+  .location-subtitle {
+    font-size: 20px;
+  }
+  
+  .address-details p {
+    font-size: 15px;
+  }
+  
+  .phone-number {
+    font-size: 17px !important;
+  }
+  
+  .map-container iframe {
+    height: 350px;
+  }
+}
+
+@media (max-width: 768px) {
+  .location-page {
+    padding: 25px 0 50px;
+  }
+  
+  .breadcrumb {
+    font-size: 12px;
+    margin-bottom: 20px;
+  }
+  
+  .location-title {
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+  
+  .location-title::after {
+    width: 60px;
+  }
+  
+  .location-card {
+    padding: 25px;
+  }
+  
+  .location-subtitle {
+    font-size: 18px;
+  }
+  
+  .address-details p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  
+  .phone-number {
+    font-size: 16px !important;
+  }
+  
+  .appointment-note {
+    font-size: 13px !important;
+  }
+  
+  .map-container iframe {
+    height: 300px;
+  }
+}
+
+@media (max-width: 576px) {
+  .location-page {
+    padding: 20px 0 40px;
+  }
+  
+  .location-title {
+    font-size: 24px;
+  }
+  
+  .location-card {
+    padding: 20px;
+  }
+  
+  .location-subtitle {
+    font-size: 16px;
+    margin-bottom: 15px;
+  }
+  
+  .address-details p {
+    font-size: 13px;
+    margin-bottom: 6px;
+  }
+  
+  .phone-number {
+    font-size: 15px !important;
+  }
+  
+  .appointment-note {
+    font-size: 12px !important;
+  }
+  
+  .map-container iframe {
+    height: 250px;
+  }
+}

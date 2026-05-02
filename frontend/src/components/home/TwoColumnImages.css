@@ -1,0 +1,67 @@
+/* Two Column Image Section */
+.two-column-section {
+  padding: 60px 0;
+  background-color: #ffffff;
+}
+
+.image-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.image-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.rounded-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.image-card:hover .rounded-image {
+  transform: scale(1.02);
+}
+
+/* Optional: Add overlay effect on hover */
+.image-card {
+  position: relative;
+}
+
+.image-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0);
+  transition: background 0.3s ease;
+  border-radius: 8px;
+}
+
+.image-card:hover::after {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .two-column-section {
+    padding: 40px 0;
+  }
+  
+  .image-card {
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 576px) {
+  .two-column-section {
+    padding: 30px 0;
+  }
+}

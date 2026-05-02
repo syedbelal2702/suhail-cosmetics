@@ -1,0 +1,168 @@
+/* Payment Page Container */
+.payment-page {
+  min-height: 100vh;
+  background-color: #ffffff;
+  padding: 40px 0 80px;
+}
+
+/* Breadcrumb Navigation */
+.breadcrumb {
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+.breadcrumb-link {
+  color: #666;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.breadcrumb-link:hover {
+  color: #e91e63;
+  text-decoration: underline;
+}
+
+.breadcrumb-separator {
+  margin: 0 8px;
+  color: #999;
+}
+
+.breadcrumb-current {
+  color: #e91e63;
+  font-weight: 500;
+}
+
+/* Page Title */
+.payment-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #2c2c2c;
+  margin-bottom: 30px;
+  position: relative;
+  padding-bottom: 15px;
+}
+
+.payment-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background-color: #e91e63;
+}
+
+/* Payment Content */
+.payment-content {
+  max-width: 900px;
+}
+
+/* Greeting */
+.payment-greeting {
+  font-size: 16px;
+  font-weight: 500;
+  color: #2c2c2c;
+  margin-bottom: 20px;
+}
+
+/* Payment Text */
+.payment-text {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+/* Thanks */
+.payment-thanks {
+  font-size: 16px;
+  color: #2c2c2c;
+  margin-bottom: 20px;
+}
+
+/* Company Name */
+.payment-company {
+  font-size: 16px;
+  font-weight: 600;
+  color: #2c2c2c;
+  margin-top: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .payment-page {
+    padding: 30px 0 60px;
+  }
+  
+  .payment-title {
+    font-size: 32px;
+  }
+  
+  .payment-text {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .payment-page {
+    padding: 25px 0 50px;
+  }
+  
+  .breadcrumb {
+    font-size: 12px;
+    margin-bottom: 20px;
+  }
+  
+  .payment-title {
+    font-size: 28px;
+    margin-bottom: 25px;
+  }
+  
+  .payment-greeting {
+    font-size: 15px;
+  }
+  
+  .payment-text {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+  
+  .payment-thanks {
+    font-size: 15px;
+  }
+  
+  .payment-company {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 576px) {
+  .payment-page {
+    padding: 20px 0 40px;
+  }
+  
+  .payment-title {
+    font-size: 24px;
+  }
+  
+  .payment-title::after {
+    width: 50px;
+    height: 2px;
+  }
+  
+  .payment-greeting {
+    font-size: 14px;
+  }
+  
+  .payment-text {
+    font-size: 13px;
+  }
+  
+  .payment-thanks {
+    font-size: 14px;
+  }
+  
+  .payment-company {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,9 @@
+export { default as Brands } from './Brands';
+export { default as Shipping } from './Shipping';
+export { default as Payment } from './Payment';
+export { default as Terms } from './Terms';
+export { default as Disclaimer } from './Disclaimer';
+export { default as Privacy } from './Privacy';
+export { default as About } from './About';
+export { default as Location } from './Location';
+export { default as Cart } from './Cart';

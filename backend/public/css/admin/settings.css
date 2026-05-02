@@ -1,0 +1,312 @@
+/* ============================================
+   SETTINGS STYLES
+   ============================================ */
+
+/* Settings Card */
+.settings-card {
+    background: white;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.settings-header {
+    padding: 25px 30px;
+    background: linear-gradient(135deg, #f8f9fa 0%, #fff 100%);
+    border-bottom: 1px solid #eef2f7;
+}
+
+.settings-header h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0;
+    color: #1f2937;
+}
+
+.settings-header h3 i {
+    color: #e91e63;
+    margin-right: 10px;
+}
+
+.settings-header p {
+    font-size: 13px;
+    color: #6b7280;
+    margin: 8px 0 0;
+}
+
+.settings-body {
+    padding: 30px;
+}
+
+/* Form Groups */
+.settings-form-group {
+    margin-bottom: 24px;
+}
+
+.settings-label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 8px;
+}
+
+.settings-label i {
+    color: #e91e63;
+    width: 20px;
+    margin-right: 8px;
+}
+
+.settings-label .required {
+    color: #dc2626;
+    margin-left: 4px;
+}
+
+.settings-input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    font-family: 'Inter', sans-serif;
+}
+
+.settings-input:focus {
+    outline: none;
+    border-color: #e91e63;
+    box-shadow: 0 0 0 3px rgba(233, 30, 99, 0.1);
+}
+
+.settings-input:hover {
+    border-color: #c7d2fe;
+}
+
+.settings-textarea {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    resize: vertical;
+    min-height: 100px;
+    font-family: 'Inter', sans-serif;
+}
+
+.settings-textarea:focus {
+    outline: none;
+    border-color: #e91e63;
+    box-shadow: 0 0 0 3px rgba(233, 30, 99, 0.1);
+}
+
+.settings-textarea:hover {
+    border-color: #c7d2fe;
+}
+
+/* Input with Icon */
+.settings-input-wrapper {
+    position: relative;
+}
+
+.settings-input-icon {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #9ca3af;
+    font-size: 16px;
+}
+
+.settings-input-wrapper .settings-input {
+    padding-left: 42px;
+}
+
+/* Help Text */
+.settings-help-text {
+    display: block;
+    font-size: 12px;
+    color: #6b7280;
+    margin-top: 6px;
+}
+
+/* Logo Upload Section */
+.settings-logo-section {
+    background: #f8f9fa;
+    border-radius: 16px;
+    padding: 20px;
+    margin-top: 10px;
+}
+
+.settings-current-logo {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eef2f7;
+}
+
+.settings-current-logo img {
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    max-height: 80px;
+}
+
+.settings-current-logo-info h6 {
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 0 4px;
+    color: #1f2937;
+}
+
+.settings-current-logo-info p {
+    font-size: 12px;
+    color: #6b7280;
+    margin: 0;
+}
+
+/* File Upload Area */
+.settings-upload-area {
+    border: 2px dashed #e5e7eb;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    background: white;
+}
+
+.settings-upload-area:hover {
+    border-color: #e91e63;
+    background: #fff5f7;
+}
+
+.settings-upload-area i {
+    font-size: 32px;
+    color: #cbd5e1;
+    margin-bottom: 8px;
+}
+
+.settings-upload-area p {
+    color: #6b7280;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* Action Buttons */
+.settings-actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 1px solid #eef2f7;
+}
+
+.settings-save-btn {
+    background: linear-gradient(135deg, #e91e63, #c2185b);
+    border: none;
+    padding: 12px 32px;
+    border-radius: 12px;
+    font-weight: 600;
+    color: white;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.settings-save-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(233, 30, 99, 0.3);
+}
+
+.settings-cancel-btn {
+    background: #f1f5f9;
+    border: none;
+    padding: 12px 32px;
+    border-radius: 12px;
+    font-weight: 600;
+    color: #1f2937;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.settings-cancel-btn:hover {
+    background: #e2e8f0;
+}
+
+/* Preview Row */
+.settings-preview-row {
+    background: linear-gradient(135deg, #f8f9fa 0%, #fff 100%);
+    border-radius: 16px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.settings-preview-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 15px;
+}
+
+.settings-preview-title i {
+    color: #e91e63;
+    margin-right: 8px;
+}
+
+.settings-preview-box {
+    background: white;
+    border: 1px solid #eef2f7;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+}
+
+.settings-preview-logo {
+    max-height: 50px;
+    margin-bottom: 10px;
+}
+
+.settings-preview-name {
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 4px;
+}
+
+.settings-preview-email {
+    font-size: 12px;
+    color: #6b7280;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .settings-body {
+        padding: 20px;
+    }
+    
+    .settings-header {
+        padding: 20px;
+    }
+    
+    .settings-actions {
+        flex-direction: column;
+    }
+    
+    .settings-save-btn,
+    .settings-cancel-btn {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .settings-current-logo {
+        flex-direction: column;
+        text-align: center;
+    }
+}

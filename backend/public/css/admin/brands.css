@@ -1,0 +1,235 @@
+/* ============================================
+   BRAND MANAGEMENT STYLES
+   ============================================ */
+
+/* Brands Table Container */
+.brands-table-container {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+}
+
+.brands-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.brands-table thead {
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+}
+
+.brands-table th {
+    padding: 16px 20px;
+    color: white;
+    font-weight: 600;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.brands-table td {
+    padding: 16px 20px;
+    border-bottom: 1px solid #eef2f7;
+    vertical-align: middle;
+}
+
+.brands-table tbody tr {
+    transition: all 0.3s ease;
+}
+
+.brands-table tbody tr:hover {
+    background: #f8f9fa;
+}
+
+/* Brand Logo Cell */
+.brand-logo-cell {
+    width: 60px;
+    text-align: center;
+}
+
+.brand-logo {
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    object-fit: cover;
+    background: #f8f9fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.brand-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.brand-logo-placeholder {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #f0f0f0, #e0e0e0);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #cbd5e1;
+    font-size: 20px;
+}
+
+/* Brand Name Cell */
+.brand-name-cell {
+    font-weight: 600;
+    color: var(--dark);
+}
+
+.brand-description {
+    font-size: 12px;
+    color: var(--gray);
+    margin-top: 4px;
+    max-width: 250px;
+}
+
+/* Slug Cell */
+.brand-slug {
+    font-size: 12px;
+    color: var(--gray);
+    font-family: monospace;
+    background: #f8f9fa;
+    padding: 4px 8px;
+    border-radius: 6px;
+    display: inline-block;
+}
+
+/* Products Count */
+.brand-products-count {
+    display: inline-block;
+    background: #f1f5f9;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--dark);
+}
+
+/* Brand Form Card */
+.brand-form-card {
+    background: white;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+}
+
+.brand-form-header {
+    padding: 20px 30px;
+    background: linear-gradient(135deg, #f8f9fa 0%, #fff 100%);
+    border-bottom: 1px solid #eef2f7;
+}
+
+.brand-form-header h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+    color: var(--dark);
+}
+
+.brand-form-header h3 i {
+    color: var(--primary);
+    margin-right: 10px;
+}
+
+.brand-form-body {
+    padding: 30px;
+}
+
+/* Logo Upload Area */
+.logo-upload-area {
+    border: 2px dashed #e5e7eb;
+    border-radius: 16px;
+    padding: 30px;
+    text-align: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    background: #fafafa;
+}
+
+.logo-upload-area:hover {
+    border-color: var(--primary);
+    background: #fff5f7;
+}
+
+.logo-upload-area i {
+    font-size: 48px;
+    color: #cbd5e1;
+    margin-bottom: 12px;
+}
+
+.logo-upload-area p {
+    color: var(--gray);
+    font-size: 14px;
+    margin: 0;
+}
+
+.current-logo {
+    background: #f8f9fa;
+    border-radius: 12px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.current-logo img {
+    border-radius: 12px;
+    box-shadow: var(--shadow-sm);
+    max-height: 80px;
+}
+
+/* Empty State */
+.empty-state-brands {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.empty-state-brands i {
+    font-size: 64px;
+    color: #cbd5e1;
+    margin-bottom: 20px;
+}
+
+.empty-state-brands h4 {
+    font-size: 18px;
+    color: var(--dark);
+    margin-bottom: 10px;
+}
+
+.empty-state-brands p {
+    color: var(--gray);
+    margin-bottom: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .brands-table-container {
+        overflow-x: auto;
+    }
+    
+    .brands-table {
+        min-width: 700px;
+    }
+    
+    .brand-form-body {
+        padding: 20px;
+    }
+    
+    .brand-form-header {
+        padding: 15px 20px;
+    }
+    
+    .current-logo {
+        flex-direction: column;
+        text-align: center;
+    }
+}

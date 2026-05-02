@@ -1,0 +1,375 @@
+/* ============================================
+   REPORTS & ANALYTICS STYLES
+   ============================================ */
+
+/* Reports Dashboard Cards */
+.reports-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.report-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    text-decoration: none;
+    display: block;
+}
+
+.report-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 30px rgba(0, 0, 0, 0.1);
+}
+
+.report-card-inner {
+    padding: 30px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.report-card-inner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+}
+
+.report-card.sales .report-card-inner::before {
+    background: linear-gradient(90deg, #667eea, #764ba2);
+}
+
+.report-card.products .report-card-inner::before {
+    background: linear-gradient(90deg, #10b981, #059669);
+}
+
+.report-card.customers .report-card-inner::before {
+    background: linear-gradient(90deg, #3b82f6, #1d4ed8);
+}
+
+.report-card.revenue .report-card-inner::before {
+    background: linear-gradient(90deg, #f59e0b, #d97706);
+}
+
+.report-icon {
+    width: 70px;
+    height: 70px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 28px;
+    color: white;
+}
+
+.report-card.sales .report-icon {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+}
+
+.report-card.products .report-icon {
+    background: linear-gradient(135deg, #10b981, #059669);
+    box-shadow: 0 10px 20px rgba(16, 185, 129, 0.3);
+}
+
+.report-card.customers .report-icon {
+    background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+    box-shadow: 0 10px 20px rgba(59, 130, 246, 0.3);
+}
+
+.report-card.revenue .report-icon {
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+    box-shadow: 0 10px 20px rgba(245, 158, 11, 0.3);
+}
+
+.report-card h5 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 8px;
+}
+
+.report-card p {
+    font-size: 13px;
+    color: #6b7280;
+    margin: 0;
+}
+
+/* Stats Cards */
+.report-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.report-stat-card {
+    background: white;
+    border-radius: 20px;
+    padding: 24px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    border: 1px solid #eef2f7;
+}
+
+.report-stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.report-stat-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+}
+
+.report-stat-icon i {
+    font-size: 24px;
+    color: white;
+}
+
+.report-stat-icon.primary {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.report-stat-icon.success {
+    background: linear-gradient(135deg, #10b981, #059669);
+}
+
+.report-stat-icon.info {
+    background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+}
+
+.report-stat-icon.warning {
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+.report-stat-info h3 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 4px;
+}
+
+.report-stat-info p {
+    font-size: 13px;
+    color: #6b7280;
+    margin: 0;
+}
+
+/* Report Charts */
+.report-chart-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    margin-bottom: 24px;
+}
+
+.report-chart-header {
+    padding: 20px 25px;
+    background: linear-gradient(135deg, #f8f9fa 0%, #fff 100%);
+    border-bottom: 1px solid #eef2f7;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.report-chart-header h5 {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+    color: #1f2937;
+}
+
+.report-chart-header h5 i {
+    color: #e91e63;
+    margin-right: 8px;
+}
+
+.report-chart-body {
+    padding: 25px;
+}
+
+/* Filter Form */
+.report-filter-card {
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    border: 1px solid #eef2f7;
+}
+
+.report-filter-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 8px;
+}
+
+.report-filter-select {
+    width: 100%;
+    padding: 10px 16px;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    font-size: 14px;
+    transition: all 0.3s;
+    background: white;
+    cursor: pointer;
+}
+
+.report-filter-select:focus {
+    outline: none;
+    border-color: #e91e63;
+    box-shadow: 0 0 0 3px rgba(233, 30, 99, 0.1);
+}
+
+/* Products Table */
+.report-products-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.report-products-table thead {
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+}
+
+.report-products-table th {
+    padding: 14px 16px;
+    color: white;
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.report-products-table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #eef2f7;
+}
+
+.report-products-table tbody tr {
+    transition: all 0.3s;
+}
+
+.report-products-table tbody tr:hover {
+    background: #f8f9fa;
+}
+
+/* Rank Badge */
+.rank-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.rank-1 {
+    background: linear-gradient(135deg, #fbbf24, #f59e0b);
+    color: white;
+}
+
+.rank-2 {
+    background: linear-gradient(135deg, #94a3b8, #64748b);
+    color: white;
+}
+
+.rank-3 {
+    background: linear-gradient(135deg, #cd7f32, #b45309);
+    color: white;
+}
+
+.rank-other {
+    background: #f1f5f9;
+    color: #475569;
+}
+
+/* Export Button */
+.report-export-card {
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    margin-top: 24px;
+}
+
+.report-export-btn {
+    background: linear-gradient(135deg, #10b981, #059669);
+    border: none;
+    padding: 12px 28px;
+    border-radius: 12px;
+    color: white;
+    font-weight: 600;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.report-export-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(16, 185, 129, 0.3);
+    color: white;
+}
+
+/* Back Button */
+.report-back-btn {
+    background: #f1f5f9;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 12px;
+    color: #1f2937;
+    font-weight: 600;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.report-back-btn:hover {
+    background: #e2e8f0;
+    color: #1f2937;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .reports-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    
+    .report-stats-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    
+    .report-chart-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .report-products-table {
+        min-width: 500px;
+    }
+}

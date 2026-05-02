@@ -1,0 +1,190 @@
+/* Shipping Page Container */
+.shipping-page {
+  min-height: 100vh;
+  background-color: #ffffff;
+  padding: 40px 0 80px;
+}
+
+/* Breadcrumb Navigation */
+.breadcrumb {
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+.breadcrumb-link {
+  color: #666;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.breadcrumb-link:hover {
+  color: #e91e63;
+  text-decoration: underline;
+}
+
+.breadcrumb-separator {
+  margin: 0 8px;
+  color: #999;
+}
+
+.breadcrumb-current {
+  color: #e91e63;
+  font-weight: 500;
+}
+
+/* Page Title */
+.shipping-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #2c2c2c;
+  margin-bottom: 30px;
+  position: relative;
+  padding-bottom: 15px;
+}
+
+.shipping-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background-color: #e91e63;
+}
+
+/* Shipping Content */
+.shipping-content {
+  max-width: 900px;
+}
+
+/* Shipping Text */
+.shipping-text {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* Shipping Note Box */
+.shipping-note {
+  background-color: #f9f9f9;
+  border-left: 4px solid #e91e63;
+  padding: 20px 25px;
+  margin-bottom: 30px;
+  border-radius: 4px;
+}
+
+.note-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #e91e63;
+  margin-bottom: 10px;
+}
+
+.note-text {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #555;
+  margin: 0;
+}
+
+/* Contact Text */
+.shipping-contact {
+  font-size: 16px;
+  color: #2c2c2c;
+  font-weight: 500;
+  margin-top: 20px;
+  padding-top: 10px;
+  border-top: 1px solid #eaeaea;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .shipping-page {
+    padding: 30px 0 60px;
+  }
+  
+  .shipping-title {
+    font-size: 32px;
+  }
+  
+  .shipping-text {
+    font-size: 15px;
+  }
+  
+  .note-text {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .shipping-page {
+    padding: 25px 0 50px;
+  }
+  
+  .breadcrumb {
+    font-size: 12px;
+    margin-bottom: 20px;
+  }
+  
+  .shipping-title {
+    font-size: 28px;
+    margin-bottom: 25px;
+  }
+  
+  .shipping-text {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+  
+  .shipping-note {
+    padding: 15px 20px;
+  }
+  
+  .note-title {
+    font-size: 15px;
+  }
+  
+  .note-text {
+    font-size: 13px;
+  }
+  
+  .shipping-contact {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 576px) {
+  .shipping-page {
+    padding: 20px 0 40px;
+  }
+  
+  .shipping-title {
+    font-size: 24px;
+  }
+  
+  .shipping-title::after {
+    width: 50px;
+    height: 2px;
+  }
+  
+  .shipping-text {
+    font-size: 13px;
+  }
+  
+  .shipping-note {
+    padding: 12px 15px;
+  }
+  
+  .note-title {
+    font-size: 14px;
+  }
+  
+  .note-text {
+    font-size: 12px;
+  }
+  
+  .shipping-contact {
+    font-size: 13px;
+  }
+}
